@@ -1,0 +1,10 @@
+#git notes
+- git remote  -v -see remotes
+- git remote add origin url -add remote
+- git push -u origin main - first push
+
+#branching
+-git branch -list branches -git checkout -b name - create and switch 
+-git checkout main -switch back to main
+
+
