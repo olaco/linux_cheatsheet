@@ -1,5 +1,9 @@
 
+
 #Linux Cheatsheet - updated on master
+Linux Cheatsheet
+
+
 
 #Bash commands – cheatsheet
 
@@ -110,9 +114,10 @@ whoami #to show username
 
 hostname -I – to show ip adddress
 
-#processes 
-ps aux | grep name -find process
-killall processname - kill by name
+
+	
+#processes
+ps aux | grep name -find process killall processname - kill by name
 
 #networking
 ping-c 4 google.com - test connection
